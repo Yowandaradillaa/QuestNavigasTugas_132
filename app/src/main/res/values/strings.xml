@@ -1,0 +1,19 @@
+<resources>
+    <!-- Nama aplikasi -->
+    <string name="app_name">CARD-LST</string>
+
+    <!-- Halaman Awal -->
+    <string name="selamat_datang">Selamat Datang</string>
+    <string name="nama_pengguna">Yowanda Radilla Asmara</string>
+    <string name="nim_pengguna">20230140132</string>
+    <string name="tombol_submit">Submit</string>
+
+    <!-- List Peserta -->
+    <string name="judul_list_peserta">List Daftar Peserta</string>
+    <string name="label_nama_lengkap">Nama Lengkap</string>
+    <string name="label_jenis_kelamin">Jenis Kelamin</string>
+    <string name="label_status">Status Perkawinan</string>
+    <string name="label_alamat">Alamat</string>
+    <string name="tombol_beranda">Beranda</string>
+    <string name="tombol_formulir">Formulir Pendaftaran</string>
+</resources>
