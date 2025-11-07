@@ -17,3 +17,17 @@ enum class Navigasi {
     ListPeserta,
     Formulir
 }
+
+@Composable
+fun DataApp(
+    navController: NavHostController = rememberNavController(),
+    modifier: Modifier = Modifier
+) {
+    Scaffold { innerPadding ->
+
+        NavHost(
+            navController = navController,
+            startDestination = Navigasi.SelamatDatang.name,
+            modifier = modifier.padding(innerPadding)
+        )
+}
