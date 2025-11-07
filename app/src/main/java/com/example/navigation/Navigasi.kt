@@ -12,3 +12,8 @@ import com.example.navigation.view.FormDataDiri
 import com.example.navigation.view.ListPeserta
 import com.example.navigation.view.HalamanAwal
 
+enum class Navigasi {
+    SelamatDatang,
+    ListPeserta,
+    Formulir
+}
