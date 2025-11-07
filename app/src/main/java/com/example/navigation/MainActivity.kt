@@ -21,6 +21,15 @@ class MainActivity : ComponentActivity() {
                 Surface(
                     modifier = Modifier.fillMaxSize(),
                     color = MaterialTheme.colorScheme.background
-                )
+                ) {
+                    Scaffold { innerPadding ->
+                        // Panggil fungsi utama navigasi kamu
+                        DataApp(
+                            modifier = Modifier.padding(innerPadding)
+                        )
+                    }
+                }
+            }
+        }
     }
 }
