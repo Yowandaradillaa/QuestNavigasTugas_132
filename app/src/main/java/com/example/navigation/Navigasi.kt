@@ -52,7 +52,14 @@ fun DataApp(
                 )
             }
 
-
+            // Halaman 3: Formulir Pendaftaran
+            composable(route = Navigasi.Formulir.name) {
+                FormDataDiri(
+                    onSubmitClick = {
+                        navController.navigate(Navigasi.ListPeserta.name)
+                    }
+                )
+            }
         }
     }
 }
