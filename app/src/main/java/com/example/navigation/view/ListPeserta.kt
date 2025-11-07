@@ -88,6 +88,26 @@ fun ListPeserta(
                     }
                 }
             }
+            Spacer(modifier = Modifier.height(30.dp))
+
+            // Tombol Beranda
+            Button(
+                onClick = onHomeClick,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(50.dp),
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = Color(0xFF2196F3)
+                ),
+                shape = RoundedCornerShape(10.dp)
+            ) {
+                Text(
+                    text = stringResource(R.string.tombol_beranda),
+                    fontSize = 16.sp,
+                    color = Color.White,
+                    fontWeight = FontWeight.Bold
+                )
+            }
 
         }
 }
