@@ -26,4 +26,17 @@ fun FormDataDiri(
     var textStatus by remember { mutableStateOf("") }
     var showDialog by remember { mutableStateOf(false) }
 
+    val genderList = listOf(
+        stringResource(R.string.pilih_jk_laki),
+        stringResource(R.string.pilih_jk_perempuan)
+    )
+
+    val statusList = listOf(
+        stringResource(R.string.status_janda),
+        stringResource(R.string.status_lajang),
+        stringResource(R.string.status_duda)
+    )
+
+    val blueApp = Color(0xFF2196F3)
+
 }
