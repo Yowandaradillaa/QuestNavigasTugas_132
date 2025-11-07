@@ -111,6 +111,16 @@ fun FormDataDiri(
                 }
             }
 
+            Spacer(modifier = Modifier.height(16.dp))
+
+            OutlinedTextField(
+                value = textAlamat,
+                onValueChange = { textAlamat = it },
+                label = { Text(stringResource(R.string.label_alamat)) },
+                placeholder = { Text(stringResource(R.string.hint_alamat)) },
+                modifier = Modifier.fillMaxWidth()
+            )
+
         }
     }
 }
