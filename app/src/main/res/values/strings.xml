@@ -16,4 +16,20 @@
     <string name="label_alamat">Alamat</string>
     <string name="tombol_beranda">Beranda</string>
     <string name="tombol_formulir">Formulir Pendaftaran</string>
+
+    <!-- Formulir Pendaftaran -->
+    <string name="judul_formulir">Formulir Pendaftaran</string>
+    <string name="hint_nama">Isian nama lengkap</string>
+    <string name="hint_alamat">Alamat</string>
+    <string name="pilih_jk_laki">Laki-laki</string>
+    <string name="pilih_jk_perempuan">Perempuan</string>
+    <string name="status_janda">Janda</string>
+    <string name="status_lajang">Lajang</string>
+    <string name="status_duda">Duda</string>
+
+    <!-- Umum -->
+    <string name="submit">Submit</string>
+    <string name="back">Back</string>
+    <string name="home">Beranda</string>
+    <string name="tampil">Tampilan Data</string>
 </resources>
