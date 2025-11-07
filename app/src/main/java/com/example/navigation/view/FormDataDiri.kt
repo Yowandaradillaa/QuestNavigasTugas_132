@@ -139,6 +139,27 @@ fun FormDataDiri(
                 )
             }
         }
+
+        // 🟦 Pop-up Dialog
+        if (showDialog) {
+            AlertDialog(
+                onDismissRequest = { showDialog = false },
+                title = {
+                    Text(
+                        text = "Data Pendaftaran",
+                        fontWeight = FontWeight.Bold,
+                        fontSize = 18.sp
+                    )
+                },
+                text = {
+                    Column {
+                        Text("Nama : $textNama")
+                        Text("Gender : $textJK")
+                        Text("Status : $textStatus")
+                        Text("Alamat : $textAlamat")
+                    }
+                },
+
         }
     }
 }
