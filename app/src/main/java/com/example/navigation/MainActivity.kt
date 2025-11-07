@@ -12,3 +12,15 @@ import androidx.compose.material3.Surface
 import androidx.compose.ui.Modifier
 import com.example.navigation.ui.theme.NavigationTheme
 
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent {
+            NavigationTheme {
+                Surface(
+                    modifier = Modifier.fillMaxSize(),
+                    color = MaterialTheme.colorScheme.background
+                )
+    }
+}
