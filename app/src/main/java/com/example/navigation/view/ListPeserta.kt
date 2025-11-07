@@ -90,7 +90,7 @@ fun ListPeserta(
             }
             Spacer(modifier = Modifier.height(30.dp))
 
-            // Tombol Beranda
+
             Button(
                 onClick = onHomeClick,
                 modifier = Modifier
@@ -109,5 +109,24 @@ fun ListPeserta(
                 )
             }
 
+            Button(
+                onClick = onFormulirClick,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(50.dp),
+                colors = ButtonDefaults.buttonColors(
+                    containerColor = Color(0xFF64B5F6)
+                ),
+                shape = RoundedCornerShape(10.dp)
+            ) {
+                Text(
+                    text = stringResource(R.string.tombol_formulir),
+                    fontSize = 16.sp,
+                    color = Color.White,
+                    fontWeight = FontWeight.Bold
+                )
+
+            }
         }
+    }
 }
