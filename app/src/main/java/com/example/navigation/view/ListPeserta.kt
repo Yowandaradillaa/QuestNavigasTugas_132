@@ -17,3 +17,17 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.navigation.R
 
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun ListPeserta(
+    onHomeClick: () -> Unit,
+    onFormulirClick: () -> Unit
+) {
+    val items = listOf(
+        Pair(stringResource(id = R.string.label_nama_lengkap), "Asep Kasep"),
+        Pair(stringResource(id = R.string.label_jenis_kelamin), "Laki-Laki"),
+        Pair(stringResource(id = R.string.label_status), "Lajang"),
+        Pair(stringResource(id = R.string.label_alamat), "Bandung")
+    )
+
+}
