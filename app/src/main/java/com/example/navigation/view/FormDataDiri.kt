@@ -53,5 +53,24 @@ fun FormDataDiri(
                 )
             )
         }
-    )
+    ) { innerPadding ->
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(innerPadding)
+                .padding(dimensionResource(id = R.dimen.padding_medium)),
+            verticalArrangement = Arrangement.Top
+        ) {
+            Spacer(modifier = Modifier.height(8.dp))
+
+            OutlinedTextField(
+                value = textNama,
+                onValueChange = { textNama = it },
+                label = { Text(stringResource(R.string.label_nama_lengkap)) },
+                placeholder = { Text(stringResource(R.string.hint_nama)) },
+                modifier = Modifier.fillMaxWidth()
+            )
+
+
+    }
 }
