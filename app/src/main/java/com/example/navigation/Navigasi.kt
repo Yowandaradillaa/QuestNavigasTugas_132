@@ -40,5 +40,19 @@ fun DataApp(
                 )
             }
 
+            // Halaman 2: List Peserta
+            composable(route = Navigasi.ListPeserta.name) {
+                ListPeserta(
+                    onHomeClick = {
+                        navController.navigate(Navigasi.SelamatDatang.name)
+                    },
+                    onFormulirClick = {
+                        navController.navigate(Navigasi.Formulir.name)
+                    }
+                )
+            }
+
+
+        }
     }
 }
