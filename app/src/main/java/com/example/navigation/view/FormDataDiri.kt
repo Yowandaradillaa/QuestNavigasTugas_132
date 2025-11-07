@@ -39,4 +39,19 @@ fun FormDataDiri(
 
     val blueApp = Color(0xFF2196F3)
 
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = {
+                    Text(
+                        text = stringResource(R.string.judul_formulir),
+                        color = Color.White
+                    )
+                },
+                colors = TopAppBarDefaults.topAppBarColors(
+                    containerColor = blueApp
+                )
+            )
+        }
+    )
 }
