@@ -30,4 +30,27 @@ fun ListPeserta(
         Pair(stringResource(id = R.string.label_alamat), "Bandung")
     )
 
+    Scaffold(
+        topBar = {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(
+                        brush = Brush.verticalGradient(
+                            colors = listOf(Color(0xFF2196F3), Color(0xFF64B5F6)) // Gradasi biru
+                        )
+                    )
+                    .padding(vertical = 16.dp),
+                contentAlignment = Alignment.Center
+            ) {
+                Text(
+                    text = stringResource(R.string.judul_list_peserta),
+                    fontSize = 22.sp,
+                    color = Color.White,
+                    fontWeight = FontWeight.Bold
+                )
+            }
+        }
+    )
+    }
 }
