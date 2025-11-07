@@ -29,5 +29,16 @@ fun DataApp(
             navController = navController,
             startDestination = Navigasi.SelamatDatang.name,
             modifier = modifier.padding(innerPadding)
-        )
+        ) {
+
+            // Halaman 1: Selamat Datang
+            composable(route = Navigasi.SelamatDatang.name) {
+                HalamanAwal(
+                    onSubmitClick = {
+                        navController.navigate(Navigasi.ListPeserta.name)
+                    }
+                )
+            }
+
+    }
 }
