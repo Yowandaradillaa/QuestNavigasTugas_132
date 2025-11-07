@@ -47,6 +47,16 @@ fun HalamanAwal(
                     color = Color.White
                 )
 
+                Spacer(modifier = Modifier.height(16.dp))
+                Image(
+                    painter = painterResource(id = R.drawable.nailong),
+                    contentDescription = "Gambar Nailong",
+                    modifier = Modifier
+                        .height(160.dp)
+                        .width(160.dp),
+                    contentScale = ContentScale.Crop
+                )
 
+        }
     }
 }
