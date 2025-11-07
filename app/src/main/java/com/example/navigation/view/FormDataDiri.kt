@@ -159,7 +159,23 @@ fun FormDataDiri(
                         Text("Alamat : $textAlamat")
                     }
                 },
-
+                confirmButton = {
+                    TextButton(
+                        onClick = {
+                            onSubmitClick()
+                            showDialog = false
+                        }
+                    ) {
+                        Text(
+                            text = "OK",
+                            color = blueApp,
+                            fontWeight = FontWeight.Bold
+                        )
+                    }
+                },
+                containerColor = Color.White,
+                shape = RoundedCornerShape(16.dp)
+            )
         }
     }
 }
