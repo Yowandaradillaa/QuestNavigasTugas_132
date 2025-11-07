@@ -57,6 +57,19 @@ fun HalamanAwal(
                     contentScale = ContentScale.Crop
                 )
 
+                Spacer(modifier = Modifier.height(dimensionResource(id = R.dimen.padding_small)))
+                Text(
+                    text = stringResource(R.string.nama_pengguna),
+                    color = Color.White,
+                    fontSize = 18.sp
+                )
+                Text(
+                    text = stringResource(R.string.nim_pengguna),
+                    color = Color.White,
+                    fontSize = 18.sp
+                )
+
+            }
         }
     }
 }
