@@ -18,4 +18,19 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.navigation.R
 
-
+@Composable
+fun HalamanAwal(
+    onSubmitClick: () -> Unit
+) {
+    Scaffold { innerPadding ->
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(
+                    brush = Brush.verticalGradient(
+                        colors = listOf(Color(0xFF0D47A1), Color(0xFF5472D3))
+                    )
+                )
+                .padding(innerPadding)
+        )
+}
