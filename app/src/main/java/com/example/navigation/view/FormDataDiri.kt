@@ -91,6 +91,26 @@ fun FormDataDiri(
                 }
             }
 
+            Spacer(modifier = Modifier.height(8.dp))
+
+            Text(
+                stringResource(R.string.label_status),
+                fontWeight = FontWeight.Bold
+            )
+            statusList.forEach { item ->
+                Row(
+                    Modifier
+                        .selectable(
+                            selected = textStatus == item,
+                            onClick = { textStatus = item }
+                        )
+                        .padding(4.dp)
+                ) {
+                    RadioButton(selected = textStatus == item, onClick = { textStatus = item })
+                    Text(item)
+                }
+            }
+
         }
     }
 }
