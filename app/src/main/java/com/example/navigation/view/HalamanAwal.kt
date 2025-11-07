@@ -69,6 +69,17 @@ fun HalamanAwal(
                     fontSize = 18.sp
                 )
 
+                Spacer(modifier = Modifier.height(40.dp))
+                Button(
+                    onClick = onSubmitClick,
+                    colors = ButtonDefaults.buttonColors(containerColor = Color.White)
+                ) {
+                    Text(
+                        text = stringResource(R.string.tombol_submit),
+                        color = Color(0xFF0D47A1),
+                        fontWeight = FontWeight.Bold
+                    )
+                }
             }
         }
     }
