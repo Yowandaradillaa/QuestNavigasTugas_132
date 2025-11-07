@@ -71,6 +71,26 @@ fun FormDataDiri(
                 modifier = Modifier.fillMaxWidth()
             )
 
+            Spacer(modifier = Modifier.height(16.dp))
 
+            Text(
+                stringResource(R.string.label_jenis_kelamin),
+                fontWeight = FontWeight.Bold
+            )
+            genderList.forEach { item ->
+                Row(
+                    Modifier
+                        .selectable(
+                            selected = textJK == item,
+                            onClick = { textJK = item }
+                        )
+                        .padding(4.dp)
+                ) {
+                    RadioButton(selected = textJK == item, onClick = { textJK = item })
+                    Text(item)
+                }
+            }
+
+        }
     }
 }
